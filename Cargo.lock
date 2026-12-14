@@ -4794,7 +4794,7 @@ dependencies = [
 [[package]]
 name = "tracing-batteries"
 version = "0.1.0"
-source = "git+https://github.com/sierrasoftworks/tracing-batteries-rs.git#6be937132393d20ed00c42e035ed40bb5f3d3454"
+source = "git+https://github.com/sierrasoftworks/tracing-batteries-rs.git#cc8b88a88852c7c7e12e1879b5fb4d313dae5b06"
 dependencies = [
  "chrono",
  "hex",
